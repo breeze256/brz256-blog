@@ -745,7 +745,7 @@ gitalk:
 # Giscus
 giscus:
   enable: true
-  repo: breeze256/brz256-blog # Github repository name
+  repo: brz0x100/brz256-blog # Github repository name
   repo_id: R_kgDORRgpyQ # Github repository id
   category: Announcements # Github discussion category
   category_id: DIC_kwDORRgpyc4C2tG6 # Github discussion category id
