@@ -6,7 +6,8 @@
     "build": "deno run -A npm:hexo-cli generate",
     "clean": "deno run -A npm:hexo-cli clean",
     "deploy": "deno run -A npm:hexo-cli deploy",
-    "server": "deno run -A npm:hexo-cli server"
+    "server": "deno run -A npm:hexo-cli server",
+    "build:highlight": "deno run -A npm:hexo-cli generate --highlight"
   },
   "hexo": {
     "version": "8.1.1"
