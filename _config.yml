@@ -118,6 +118,16 @@ hide_posts:
   public_generators: []
   noindex: true
 
+# Hexo Darkmode JS
+darkmode_js:
+  enable: true
+  left: 'unset'
+  right: '32px'
+  bottom: '32px'
+  saveInCookies: true
+  autoMatchOsTheme: true
+  label: '󱩌'
+
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:

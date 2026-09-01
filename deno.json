@@ -1,0 +1,6 @@
+{
+  "allowScripts": {
+    "allow": ["npm:hexo-util@4.0.0"],
+    "deny": ["npm:hexo-util@3.3.0"]
+  }
+}
